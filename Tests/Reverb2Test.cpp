@@ -660,7 +660,7 @@ int main()
         r.check (near (high, -9.0f, 1.0f), "Post-EQ High -9 dB (Shelf 6 kHz) bei 14 kHz: " + fmt (high, 2) + " dB");
     }
 
-    //--- Valhalla-Vergleich: Korrelation, Nass-Pegel, Raumtyp, späte Diffusion ------------------
+    //--- Referenz-Vergleich: Korrelation, Nass-Pegel, Raumtyp, späte Diffusion ------------------
     {
         auto correlation = [&] (int era, int roomType)
         {
